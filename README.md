@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Aidoptio: AI adoption catalog, estimates and advisor tools is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://aidoptio.com/
+Aidoptio is a European AI adoption consultancy offering fixed‑price entry points such as a 7‑day Readiness Sprint (€4,950), in‑company AI training (€2,950 per group), AgentOps setup (from €22,500) and Pilot to Production (from €45,000). Services focus on AI governance for the EU AI Act and GDPR, helping SMBs to enterprise scale. The company is based in the Netherlands and hosts its website in the EU, providing transparent pricing and consulting expertise.
+
+**Areas:** AI · Consulting · Governance · GDPR · EU AI Act · Netherlands
+
+## Aidoptio: AI adoption catalog, estimates and advisor tools on APIs.io
+
+Everything profiled for Aidoptio: AI adoption catalog, estimates and advisor tools is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aidoptio-com/](https://apis.io/providers/aidoptio-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Aidoptio: AI adoption catalog, estimates and advisor tools Catalog API](https://apis.io/apis/aidoptio-com/aidoptio-com-catalog-api/) — Services, products and articles
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Aidoptio: AI adoption catalog, estimates and advisor tools Agentic Access](https://apis.io/agentic-access/aidoptio-com/aidoptio-com-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Catalog](https://apis.io/schemas/aidoptio-com/aidoptio-com-catalog/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aidoptio Com Context](https://apis.io/jsonld/aidoptio-com/aidoptio-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aidoptio: AI adoption catalog, estimates and advisor tools API Rules](https://apis.io/rules/aidoptio-com/aidoptio-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Aidoptio: AI adoption catalog, estimates and advisor tools Domain Security](https://apis.io/security/aidoptio-com/aidoptio-com-domain-security/)
+- [Aidoptio: AI adoption catalog, estimates and advisor tools Vulnerability Disclosure](https://apis.io/security/aidoptio-com/aidoptio-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Aidoptio: AI adoption catalog, estimates and advisor tools Plans Pricing](https://apis.io/plans/aidoptio-com/aidoptio-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://aidoptio.com/)
+- [Documentation](https://aidoptio.com/guides/rag)
+- [Getting started](https://aidoptio.com/services/agentops)
+- [API reference](https://aidoptio.com/llms.txt)
+- [Blog](https://aidoptio.com/blog)
+- [Security](https://aidoptio.com/security-compliance)
+- [Terms of service](https://aidoptio.com/terms)
+- [Privacy policy](https://aidoptio.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.7** — developing · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 66.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 32.3 |
+
+**Agent readiness 42.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 25.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aidoptio-com/](https://apis.io/providers/aidoptio-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Aidoptio: AI adoption catalog, estimates and advisor tools: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aidoptio-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
